@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+.env
+backend/.env
+*.pyc
+node_modules/
+frontend/dist/
+evs.db
+
+.env.*
+!.env.example
+backups/
+.pytest_cache/
+*.db*
+*.sqlite*
+*.log
